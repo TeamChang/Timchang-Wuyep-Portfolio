@@ -1,0 +1,9 @@
+# OS files
+.DS_Store
+
+# Server logs
+error_log
+*.log
+
+# Secrets — never commit real SMTP credentials
+email-config.php

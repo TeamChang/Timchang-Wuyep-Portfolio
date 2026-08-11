@@ -1,0 +1,30 @@
+# Timchang Wuyep
+
+> Software Engineer with 5+ years of experience building production web, mobile (iOS & Android), and AI-powered SaaS platforms. Full-stack across Next.js, Node.js, Swift, Kotlin, and TypeScript, with AI integration (OpenAI, Claude, Gemini, Qwen) and cloud services (Firebase, AWS, Google Cloud).
+
+Based in Nigeria. Currently a Software & Mobile Engineer at Nandatech Ltd. (https://nandatech.com.ng), building SaaS platforms and native iOS/Android apps across fintech, emergency response, AI, and business productivity. Pursuing a BSc in Computer Science at Miva Open University (2023-2026). Recognized by the Apple App Store Africa team for impactful mobile applications.
+
+Canonical profile: https://timchang-wuyep.nandatech.com.ng
+
+## Projects
+
+- [MessyChat](https://messychat.com): AI-powered customer communication platform helping small businesses manage social media conversations, support, bookings, and automated responses from one workspace. Web. Next.js, Node.js, TypeScript, Firebase, OpenAI API.
+- [All Things IMG](https://allthingsimg.com): AI-powered image tools suite for upscaling, background removal, compression, format conversion, and automated editing workflows. Web. Next.js, Node.js, Qwen AI API, Vercel.
+- [Invoice Receipt Generator](https://invoice-receipt-generator.com): SaaS platform and companion native iOS app ([Receipt Invoice Maker](https://apps.apple.com/us/app/receipt-invoice-maker-free/id6476115073)) for generating branded invoices, exporting PDFs, calculating taxes, and managing receipts online or offline. Web & iOS. Next.js, Node.js, Swift, PDFKit, Realm, Firebase.
+- [BulkCut Lens](https://bulkcutlens.com): AI-powered fitness platform for calorie tracking, food recognition, nutrition analysis, and personalized fitness insights. Web & iOS. Swift, Next.js, OpenAI API, Firebase.
+- [Puzzle & Play](https://apps.apple.com/us/app/id6752921632): Educational iOS puzzle app for kids ages 3-8 with 100+ interactive puzzles and activities, adaptive difficulty, progress tracking, and parental controls. iOS. Swift, SwiftUI, StoreKit, Firebase.
+- [Private Eyes](https://apps.apple.com/us/app/private-eyes-hide-photo-video/id1623168399): Privacy-focused secure media vault to encrypt, organize, upload, and sync sensitive photos and videos. iOS. Swift, Firebase, Keychain.
+
+## Skills
+
+Tech Stack: JavaScript, TypeScript, Next.js, React, Node.js, Swift, SwiftUI, Kotlin, PHP, Python, HTML5, CSS3, Tailwind CSS, Bootstrap, MySQL, REST APIs, Git & GitHub.
+Mobile: UIKit, Realm, SQLite, Core Data, MapKit, PDFKit, StoreKit, AdMob, Xcode, Android Studio.
+AI & Cloud: OpenAI API, Claude API, Gemini API, Qwen API, Firebase, AWS, Google Cloud.
+
+## Contact
+
+- Email: captaintimchang@gmail.com
+- LinkedIn: https://linkedin.com/in/timchang-wuyep
+- Twitter/X: https://twitter.com/timxhang
+- Instagram: https://www.instagram.com/tim.xhang
+- Apple Developer page: https://apps.apple.com/us/developer/nandatech-limited/id1594609723
